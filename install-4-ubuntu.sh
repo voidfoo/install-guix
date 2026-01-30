@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # install-4-ubuntu.sh
 # Installs GNU Guix (rootless / single-user mode) in Ubuntu
-# Run with: bash -c "$(curl -fsSL https://github.com/voidfoo/install-guix/install-4-ubuntu.sh)"   or just paste & run
+# Run with: bash -c "$(curl -fsSL https://raw.githubusercontent.com/voidfoo/install-guix/refs/heads/main/install-4-ubuntu.sh)"   or just paste & run
 
 set -euo pipefail
 
