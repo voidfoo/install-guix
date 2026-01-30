@@ -45,7 +45,7 @@ chmod +x guix-install.sh
 
 # Allow the script to continue even if daemon setup fails
 set +e
-./guix-install.sh
+sudo /tmp/guix-install.sh
 set -e
 
 # ──────────────────────────────────────────────────────────────────────────────
